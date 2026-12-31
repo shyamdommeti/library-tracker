@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>&#128218; Library Tracker</h1>
+  <p>Books, members and loans in one place</p>
+</header>
+<main>
+  <p id="error" role="alert"></p>
+
+  <section>
+    <h2>Members</h2>
+    <form id="addMember">
+      <input name="name" placeholder="Name" required>
+      <input name="email" type="email" placeholder="Email" required>
+      <button>Add member</button>
+    </form>
+    <label>Lend to <select id="member"></select></label>
+  </section>
+
+  <section>
+    <h2>Add a book</h2>
+    <form id="addBook">
+      <input name="title" placeholder="Title" required>
+      <input name="author" placeholder="Author" required>
+      <input name="isbn" placeholder="ISBN" required maxlength="20">
+      <button>Add book</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Books</h2>
+    <input id="search" placeholder="Search title or author">
+    <ul id="books"></ul>
+    <nav>
+      <button id="prev">Previous</button>
+      <span id="pageInfo"></span>
+      <button id="next">Next</button>
+    </nav>
+  </section>
+
+  <section>
+    <h2>Recent loans</h2>
+    <ul id="history"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
