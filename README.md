@@ -2,6 +2,8 @@
 
 A web app to manage a small library: books, members, loans and late fines.
 
+![App screenshot](screenshot.png)
+
 ## Features
 
 - Add, search and delete books (books with loan history cannot be deleted)
